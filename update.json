@@ -1,0 +1,7 @@
+{
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apk": "https://raw.githubusercontent.com/yuxelmurat/XTVUP/main/surumler/YayinTV-1.3.apk",
+  "sha256": "b69559716facbbb0d75a518ede620f6141044b23f4517b8664af7be94591ffc6",
+  "notes": "QR kod artık telefon kameralarıyla rahat okunuyor. Web paneli telefona uyumlu: altta sabit kumanda çubuğu, büyük düğmeler, sadeleşmiş liste. Güncellemeler artık yeni adresten geliyor."
+}
